@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Złota rączka Wilanów i Marki · Pergole na wymiar · Piotr</title>
+<meta name="claude:search" content="Jednostronicowa strona wizytówka złotej rączki i wykonawcy drewnianych pergoli na wymiar. Ciemnozielone tło, żółta taśma miernicza, lista usług, obszar działania i duży numer telefonu.">
+<meta name="description" content="Montaż mebli, drobne naprawy i drewniane pergole na wymiar z własnego warsztatu. Wilanów, Marki i okolice. Wycena ze zdjęcia, faktura. Tel. 519 402 643.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --spruce: #1F3B2D;
+    --spruce-deep: #152A20;
+    --tape: #E9B82A;
+    --larch: #B5793A;
+    --mist: #EEF1EC;
+    --paper: #FFFFFF;
+    --ink: #1A1F1B;
+    --graphite: #4E5651;
+    --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+    --body: "Source Sans 3", system-ui, sans-serif;
+    --wrap: 68rem;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; font-family: var(--body); font-size: 1.125rem; line-height: 1.6;
+    color: var(--ink); background: var(--mist);
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--tape); outline-offset: 3px; }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.02; margin: 0; }
+  h2 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin-bottom: 1.25rem; }
+  h3 { font-size: 1.6rem; font-weight: 600; margin-bottom: .5rem; }
+  p { margin: 0 0 1rem; max-width: 38em; }
+
+  /* Header */
+  .top { background: var(--spruce-deep); color: #fff; }
+  .top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: .9rem; padding-bottom: .9rem; }
+  .brand { font-family: var(--display); font-weight: 600; font-size: 1.35rem; text-decoration: none; }
+  .brand span { color: var(--tape); }
+  .top nav { display: flex; gap: 1.5rem; font-size: 1rem; }
+  .top nav a { text-decoration: none; opacity: .85; }
+  .top nav a:hover { opacity: 1; text-decoration: underline; }
+  @media (max-width: 760px) { .top nav { display: none; } }
+
+  /* Hero */
+  .hero { background: var(--spruce); color: #fff; padding: clamp(3rem, 7vw, 5rem) 0; }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 3rem; align-items: center; }
+  .hero-photo { margin: 0; justify-self: center; width: 100%; max-width: 26rem; }
+  .hero-photo img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+  @media (max-width: 860px) {
+    .hero .wrap { grid-template-columns: 1fr; gap: 2.5rem; }
+  }
+  .hero h1 { font-size: clamp(3.2rem, 8vw, 6.2rem); text-transform: none; letter-spacing: -.01em; max-width: 14ch; }
+  .hero .sub { font-size: clamp(1.15rem, 2.2vw, 1.4rem); margin: 1.5rem 0 2rem; opacity: .92; max-width: 34em; }
+  .actions { display: flex; flex-wrap: wrap; gap: .9rem; }
+  .btn {
+    display: inline-block; font-family: var(--display); font-weight: 600; font-size: 1.35rem;
+    padding: .7rem 1.4rem; border-radius: 4px; text-decoration: none; border: 2px solid var(--tape);
+  }
+  .btn-main { background: var(--tape); color: var(--ink); }
+  .btn-main:hover { background: #f5c93f; }
+  .btn-ghost { color: #fff; }
+  .btn-ghost:hover { background: rgba(233,184,42,.15); }
+  .perks { list-style: none; padding: 0; margin: 2.5rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-size: 1rem; }
+  .perks li::before { content: ""; display: inline-block; width: .55rem; height: .55rem; background: var(--tape); margin-right: .6rem; vertical-align: .1em; }
+
+  /* Tape measure: the one decorative motif */
+  .tape {
+    height: 46px; background-color: var(--tape); position: relative; overflow: hidden;
+    background-image:
+      repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 100px),
+      repeating-linear-gradient(90deg, var(--ink) 0 1.5px, transparent 1.5px 50px),
+      repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 10px);
+    background-size: 100% 26px, 100% 18px, 100% 10px;
+    background-repeat: no-repeat;
+    background-position: 0 0, 0 0, 0 0;
+  }
+
+  /* Sections */
+  section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  .lead { font-size: 1.2rem; color: var(--graphite); }
+
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  @media (max-width: 860px) { .services { grid-template-columns: 1fr; } }
+  .list { list-style: none; padding: 0; margin: 1.5rem 0 0; border-top: 2px solid var(--ink); }
+  .list li { padding: .85rem 0; border-bottom: 1px solid #c9cfc9; }
+  .list b { display: block; font-weight: 600; }
+  .list li span { color: var(--graphite); }
+
+  .pergola { background: var(--paper); border-left: 8px solid var(--larch); padding: 2.25rem; }
+  @media (max-width: 520px) { .pergola { padding: 1.5rem 1.25rem; margin: 0 -.5rem; } }
+  .pergola .list { border-top-color: var(--larch); }
+  .how-pergola { background: var(--mist); padding: 1rem 1.25rem; margin-top: 1.5rem; font-size: 1.05rem; }
+
+  .firms { background: var(--spruce-deep); color: #fff; }
+  .firms .wrap { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem; align-items: center; }
+  .firms h2 { margin: 0; }
+  .firms p { margin: 0; opacity: .92; }
+  @media (max-width: 760px) { .firms .wrap { grid-template-columns: 1fr; } }
+
+  .steps { list-style: none; counter-reset: s; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .steps li { counter-increment: s; border-top: 2px solid var(--ink); padding-top: 1rem; }
+  .steps li::before { content: counter(s); display: block; font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--larch); margin-bottom: .4rem; }
+  @media (max-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+
+  .area { background: var(--paper); }
+  .areas { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 1.5rem; }
+  .areas p { margin: 0; color: var(--graphite); }
+  @media (max-width: 700px) { .areas { grid-template-columns: 1fr; } }
+
+  .contact { background: var(--spruce); color: #fff; }
+  .phone {
+    display: inline-block; font-family: var(--display); font-weight: 800; font-size: clamp(3rem, 10vw, 6rem);
+    line-height: 1; text-decoration: none; color: var(--tape); margin: .5rem 0 1.25rem;
+  }
+  .phone:hover { text-decoration: underline; text-decoration-thickness: 4px; }
+  .contact .mail { font-size: 1.3rem; }
+  .contact p { opacity: .92; }
+
+  footer { background: var(--spruce-deep); color: #c8d1cb; font-size: .95rem; padding: 1.5rem 0 5.5rem; }
+  @media (min-width: 761px) { footer { padding-bottom: 1.5rem; } }
+
+  /* Sticky call bar on phones */
+  .callbar { display: none; }
+  @media (max-width: 760px) {
+    .callbar {
+      display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; gap: .5rem;
+      padding: .6rem; background: var(--spruce-deep); box-shadow: 0 -2px 12px rgba(0,0,0,.25);
+    }
+    .callbar a { flex: 1; text-align: center; font-size: 1.2rem; padding: .6rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Piotr <span>·</span> Złota rączka i pergole</a>
+    <nav aria-label="Menu">
+      <a href="#uslugi">Usługi</a>
+      <a href="#pergole">Pergole</a>
+      <a href="#obszar">Obszar</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+    <h1>Mąż nie ma czasu? My mamy!</h1>
+    <p class="sub">Montaże, drobne naprawy i pergole z własnego warsztatu. Warszawa: Wilanów, Marki i okolice. Domy, mieszkania, biura i ogrody.</p>
+    <div class="actions">
+      <a class="btn btn-main" href="tel:+48519402643">Zadzwoń: 519 402 643</a>
+      <a class="btn btn-ghost" href="mailto:chlopakidobre@gmail.com?subject=Wycena">Wyślij zdjęcie do wyceny</a>
+    </div>
+    <ul class="perks">
+      <li>Wycena na podstawie opisu lub zdjęcia</li>
+      <li>Faktura dla klientów prywatnych i firm</li>
+      <li>Pergole na wymiar z własnego warsztatu</li>
+    </ul>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/piotr.jpg" width="900" height="986" alt="Piotr, złota rączka, na tle swoich narzędzi">
+    </figure>
+  </div>
+</section>
+<div class="tape" aria-hidden="true"></div>
+
+<section id="uslugi">
+  <div class="wrap services">
+    <div>
+      <h2>Złota rączka</h2>
+      <p class="lead">Drobne prace, na które w domu zawsze brakuje czasu albo narzędzi. Przyjeżdżamy z własnym sprzętem i sprzątamy po sobie.</p>
+      <ul class="list">
+        <li><b>Meble</b><span>Składanie i montaż mebli, także z IKEA, BRW i Agata Meble</span></li>
+        <li><b>Montaż na ścianie</b><span>Telewizory, półki, lustra, karnisze</span></li>
+        <li><b>Oświetlenie i elektryka</b><span>Lampy, żyrandole, wymiana gniazdek i włączników</span></li>
+        <li><b>Naprawy</b><span>Regulacja zawiasów, naprawa szafek i drzwi</span></li>
+        <li><b>Wykończenie</b><span>Montaż rolet i akcesoriów domowych</span></li>
+        <li><b>Inne drobne prace</b><span>Napisz, co trzeba zrobić, a powiemy, czy się podejmiemy</span></li>
+      </ul>
+    </div>
+
+    <div class="pergola" id="pergole">
+      <h2>Pergole na wymiar</h2>
+      <p class="lead">Drewniane pergole robimy we własnym warsztacie, dopasowane do Twojego tarasu, ogrodu i stylu domu. Zajmujemy się całością: od pomiaru, przez wykonanie, po montaż na miejscu.</p>
+      <ul class="list">
+        <li><b>Pergole drewniane na wymiar</b><span>Projekt pod konkretne miejsce i potrzeby</span></li>
+        <li><b>Pergole gotowe</b><span>Szybszy i tańszy montaż sprawdzonych modeli</span></li>
+        <li><b>Szklarnie, szopy i domki ogrodowe</b><span>Montaż i budowa</span></li>
+      </ul>
+      <p class="how-pergola">Wyślij zdjęcie miejsca i przybliżone wymiary. Przygotujemy wycenę, a po akceptacji ustalimy termin pomiaru i montażu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="firms">
+  <div class="wrap">
+    <h2>Dla firm</h2>
+    <p>Urządzamy i doposażamy biura: biurka, krzesła, regały, szafy, stoły konferencyjne i całe stanowiska pracy, także kompleksowo w nowych biurach. Wystawiamy faktury.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Jak pracujemy</h2>
+    <ol class="steps">
+      <li>Dzwonisz albo wysyłasz opis i zdjęcie tego, co trzeba zrobić.</li>
+      <li>Dostajesz wycenę, bez zobowiązań.</li>
+      <li>Umawiamy termin, który Ci pasuje.</li>
+      <li>Robimy robotę, sprzątamy i rozliczamy się, na paragon lub fakturę.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- Realizacje: galeria zdjęć do dodania później -->
+
+<section class="area" id="obszar">
+  <div class="wrap">
+    <h2>Obszar działania</h2>
+    <div class="areas">
+      <div>
+        <h3>Wilanów i okolice</h3>
+        <p>Miasteczko Wilanów, Zawady, Powsin, Powsinek, Mokotów, Ursynów, Konstancin-Jeziorna</p>
+      </div>
+      <div>
+        <h3>Marki i okolice</h3>
+        <p>Marki, Ząbki, Kobyłka, Zielonka, Białołęka</p>
+      </div>
+    </div>
+    <p style="margin-top:2rem">Mieszkasz gdzie indziej w Warszawie? Zadzwoń, często da się dojechać.</p>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <h2>Kontakt</h2>
+    <p>Najszybciej przez telefon. Możesz też wysłać zdjęcie i opis na maila, odpowiemy z wyceną.</p>
+    <a class="phone" href="tel:+48519402643">519 402 643</a>
+    <p class="mail"><a href="mailto:chlopakidobre@gmail.com?subject=Wycena">chlopakidobre@gmail.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Piotr · Złota rączka i pergole na wymiar · Warszawa, Wilanów, Marki i okolice</div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-main" href="tel:+48519402643">Zadzwoń</a>
+  <a class="btn btn-ghost" href="mailto:chlopakidobre@gmail.com?subject=Wycena">Napisz</a>
+</div>
+
+</body>
+</html>
